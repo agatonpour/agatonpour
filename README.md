@@ -3,6 +3,12 @@
 I'm an M.S. Computer Science student at Stanford University interested in
 autonomous systems, machine learning, and intelligent decision-making.
 
+**[Explore my visual portfolio ↗](https://agatonpour.github.io/)**
+
+[<img src="https://agatonpour.github.io/morning.jpg" width="510" alt="Watch RL4Manhattan, a side-by-side simulation of two taxi dispatch policies">](https://agatonpour.github.io/)
+
+[▶ Watch RL4Manhattan · 24 seconds](https://agatonpour.github.io/)
+
 My experience spans software and AI engineering at HEMA Studio,
 building production AI/ML software and computer vision systems.
 
@@ -13,6 +19,8 @@ on autonomous robotic systems and persistent environmental monitoring:
 - **[Enabling Remote Persistent Environmental Monitoring with Robotic Platforms using an Edge-to-Cloud IoT Architecture](https://ieeexplore.ieee.org/abstract/document/11602672)** — IEEE Internet of Things Journal, 2026
 
 ## Selected Stanford projects
+
+- **[Autonomous Robot Navigation · CS237A](https://github.com/jackziti/AA274_Section)** — Our team built ROS 2 controllers for a TurtleBot, progressing from basic motion and heading control to trajectory tracking, visual detection and frontier exploration.
 
 - **[Keeping the Lights On](https://github.com/berkbtasdemir/keeping-the-lights-on) · CS224W** — Our team compared eight graph neural networks for predicting how much electricity demand goes unmet after an outage. We also [tested how well they generalize to an unseen grid](https://github.com/berkbtasdemir/keeping-the-lights-on/blob/main/results/all_results.md).
 - **RL4Manhattan · CS238** — We studied where to send idle taxis in Manhattan. Across five mornings held out of training, an 18-taxi fleet using Q-learning earned 14.6% more reward than one whose idle taxis stayed put.
