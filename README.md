@@ -5,7 +5,7 @@ autonomous systems, machine learning, and intelligent decision-making.
 
 ## Rebalancing Manhattan taxis with reinforcement learning
 
-We used Q-learning to train a central controller to rebalance 18 simulated taxis across Manhattan. It learned when and where to reposition idle vehicles. Across five mornings held out of training, the policy earned **14.6% more fleet reward** than leaving idle taxis in place.
+I used Q-learning to train a central controller to rebalance 18 simulated taxis across Manhattan. It learned when and where to reposition idle vehicles. Across five mornings held out of training, the policy earned **14.6% more fleet reward** than leaving idle taxis in place.
 
 [<img src="https://agatonpour.github.io/morning.jpg" width="510" alt="Side-by-side comparison of two taxi fleet policies">](https://agatonpour.github.io/#manhattan)
 
@@ -15,15 +15,15 @@ We used Q-learning to train a central controller to rebalance 18 simulated taxis
 
 I build computer vision tools and APIs for a 3D interior editor used by leading Swedish real estate agencies. Starting with a single listing photo, agents can select a sofa, replace it with a 3D model and drag it across the room. My work connects image segmentation with interactive editing, lighting and shadows so the new furniture looks at home in the original photograph.
 
-For a full-room restyle, our architects guide how the image models combine color, light and materials. Their trained eye brings a distinctive sense of taste and precision to every design.
+For a full-room restyle, HEMA’s architects guide how the image models combine color, light and materials. Their trained eye brings a distinctive sense of taste and precision to every design.
 
 [<img src="https://www.hema-studio.com/references/services-slatto-before.webp" width="46%" alt="Original unfinished space">](https://agatonpour.github.io/#hema) [<img src="https://www.hema-studio.com/references/services-slatto.webp" width="46%" alt="HEMA visualization of the space as a restaurant">](https://agatonpour.github.io/#hema)
 
 [Compare before and after ↗](https://agatonpour.github.io/#hema) · Images by [HEMA Studio](https://www.hema-studio.com/)
 
-## Autonomous exploration
+## Autonomous robotics
 
-Our TurtleBot chooses where to explore as it maps unfamiliar rooms. It plans routes around obstacles to avoid collisions, even as the map changes.
+I helped build a ROS 2 navigation system that lets a TurtleBot explore unfamiliar rooms. As the robot maps its surroundings, it chooses its next destination and plans a route around obstacles.
 
 [<img src="https://agatonpour.github.io/robot.jpg" width="340" alt="TurtleBot navigating through a doorway into an unfamiliar room">](https://agatonpour.github.io/#robotics)
 
@@ -39,9 +39,9 @@ on autonomous robotic systems and persistent environmental monitoring:
 
 ## Selected Stanford projects
 
-- **[Autonomous Robot Navigation · CS237A](https://github.com/jackziti/AA274_Section)** — Our team built ROS 2 controllers for a TurtleBot, progressing from basic motion and heading control to trajectory tracking, visual detection and frontier exploration.
+- **[Autonomous Robot Navigation · CS237A](https://github.com/jackziti/AA274_Section)** — I worked on heading control, trajectory tracking, visual detection and frontier exploration across seven robotics labs.
 
-- **[Keeping the Lights On](https://github.com/berkbtasdemir/keeping-the-lights-on) · CS224W** — We built a PNA–GPS hybrid that achieved the [lowest mean squared error of eight models on the UK grid](https://github.com/berkbtasdemir/keeping-the-lights-on/blob/main/results/all_results.md) when predicting unmet demand after outages.
-- **RL4Manhattan · CS238** — We evaluated reinforcement learning for fleet rebalancing, measuring fares earned after fuel and empty-mile costs.
+- **[Keeping the Lights On](https://github.com/berkbtasdemir/keeping-the-lights-on) · CS224W** — I helped develop a PNA–GPS hybrid that achieved the [lowest mean squared error of eight models on the UK grid](https://github.com/berkbtasdemir/keeping-the-lights-on/blob/main/results/all_results.md) when predicting unmet demand after outages.
+- **RL4Manhattan · CS238** — I evaluated reinforcement learning for fleet rebalancing, measuring fares earned after fuel and empty-mile costs.
 - **Bayesian Network Structure Learning · CS238** — I built a Python tool that learns a directed graph from observations and visualizes the dependencies between variables.
 - **Offline Reinforcement Learning · CS238** — I learned decision policies from recorded actions and outcomes across three environments, ranging from a 100-state problem to much larger state spaces.
