@@ -1,19 +1,17 @@
-# Hi, I'm Agaton 👋
+# Agaton · [Portfolio ↗](https://agatonpour.github.io/)
 
 I'm an M.S. Computer Science student at Stanford University interested in
 autonomous systems, machine learning, and intelligent decision-making.
 
-## [Visual portfolio ↗](https://agatonpour.github.io/)
+## Rebalancing Manhattan taxis with reinforcement learning
 
-### Coordinating a Manhattan taxi fleet
-
-We developed control policies for an 18-taxi fleet in simulation. Our Q-learning policy improved fleet reward by **14.6%** over leaving idle taxis in place. The result illustrates how centralized control could help autonomous fleets anticipate demand and coordinate where vehicles wait.
+We used Q-learning to train a central controller to rebalance 18 simulated taxis across Manhattan. It learned when and where to reposition idle vehicles. Across five mornings held out of training, the policy earned **14.6% more fleet reward** than leaving idle taxis in place.
 
 [<img src="https://agatonpour.github.io/morning.jpg" width="510" alt="Side-by-side comparison of two taxi fleet policies">](https://agatonpour.github.io/#manhattan)
 
-[▶ RL4Manhattan · 24 seconds](https://agatonpour.github.io/#manhattan)
+[▶ Watch RL4Manhattan](https://agatonpour.github.io/#manhattan)
 
-### Building [HEMA Studio](https://www.hema-studio.com)
+## Building [HEMA Studio](https://www.hema-studio.com)
 
 I build computer vision tools and APIs for a 3D interior editor used by leading Swedish real estate agencies. Starting with a single listing photo, agents can select a sofa, replace it with a 3D model and drag it across the room. My work connects image segmentation with interactive editing, lighting and shadows so the new furniture looks at home in the original photograph.
 
@@ -23,7 +21,7 @@ For a full-room restyle, our architects guide how the image models combine color
 
 [Compare before and after ↗](https://agatonpour.github.io/#hema) · Images by [HEMA Studio](https://www.hema-studio.com/)
 
-### Autonomous exploration
+## Autonomous exploration
 
 Our TurtleBot chooses where to explore as it maps unfamiliar rooms. It plans routes around obstacles to avoid collisions, even as the map changes.
 
@@ -43,7 +41,7 @@ on autonomous robotic systems and persistent environmental monitoring:
 
 - **[Autonomous Robot Navigation · CS237A](https://github.com/jackziti/AA274_Section)** — Our team built ROS 2 controllers for a TurtleBot, progressing from basic motion and heading control to trajectory tracking, visual detection and frontier exploration.
 
-- **[Keeping the Lights On](https://github.com/berkbtasdemir/keeping-the-lights-on) · CS224W** — Our team compared eight graph neural networks for predicting how much electricity demand goes unmet after an outage. We also [tested how well they generalize to an unseen grid](https://github.com/berkbtasdemir/keeping-the-lights-on/blob/main/results/all_results.md).
-- **RL4Manhattan · CS238** — We evaluated fleet control policies on five mornings held out of training, accounting for fares, fuel and empty miles.
+- **[Keeping the Lights On](https://github.com/berkbtasdemir/keeping-the-lights-on) · CS224W** — We built a PNA–GPS hybrid that achieved the [lowest mean squared error of eight models on the UK grid](https://github.com/berkbtasdemir/keeping-the-lights-on/blob/main/results/all_results.md) when predicting unmet demand after outages.
+- **RL4Manhattan · CS238** — We evaluated reinforcement learning for fleet rebalancing, measuring fares earned after fuel and empty-mile costs.
 - **Bayesian Network Structure Learning · CS238** — I built a Python tool that learns a directed graph from observations and visualizes the dependencies between variables.
 - **Offline Reinforcement Learning · CS238** — I learned decision policies from recorded actions and outcomes across three environments, ranging from a 100-state problem to much larger state spaces.
