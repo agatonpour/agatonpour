@@ -3,14 +3,21 @@
 I'm an M.S. Computer Science student at Stanford University interested in
 autonomous systems, machine learning, and intelligent decision-making.
 
-**[Explore my visual portfolio ↗](https://agatonpour.github.io/)**
+## Building [HEMA Studio](https://agatonpour.github.io/#hema)
 
-[<img src="https://agatonpour.github.io/morning.jpg" width="510" alt="Watch RL4Manhattan, a side-by-side simulation of two taxi dispatch policies">](https://agatonpour.github.io/)
+I build computer vision tools and APIs for a 3D interior editor used by leading Swedish real estate agencies. Starting with a single listing photo, agents can select a sofa, replace it with a 3D model and drag it across the room. My work connects image segmentation with interactive editing, lighting and shadows so the new furniture looks at home in the original photograph.
 
-[▶ Watch RL4Manhattan · 24 seconds](https://agatonpour.github.io/)
+[<img src="https://www.hema-studio.com/references/services-slatto-before.webp" width="46%" alt="Original unfinished space">](https://agatonpour.github.io/#hema) [<img src="https://www.hema-studio.com/references/services-slatto.webp" width="46%" alt="HEMA visualization of the space as a restaurant">](https://agatonpour.github.io/#hema)
 
-My experience spans software and AI engineering at HEMA Studio,
-building production AI/ML software and computer vision systems.
+[Compare before and after ↗](https://agatonpour.github.io/#hema) · Images by [HEMA Studio](https://www.hema-studio.com/)
+
+## [Robotics and machine learning portfolio ↗](https://agatonpour.github.io/)
+
+[<img src="https://agatonpour.github.io/robot.jpg" width="35%" alt="Watch the CS237A TurtleBot navigate a doorway">](https://agatonpour.github.io/#robotics) [<img src="https://agatonpour.github.io/morning.jpg" width="56%" alt="Watch RL4Manhattan compare taxi dispatch policies">](https://agatonpour.github.io/#manhattan)
+
+[▶ TurtleBot lab run · 13 seconds](https://agatonpour.github.io/#robotics) &nbsp; · &nbsp; [▶ RL4Manhattan · 24 seconds](https://agatonpour.github.io/#manhattan)
+
+## Research
 
 Previously, I studied Computer Science at UC Irvine, where I conducted
 research in the Robot Ecology Lab and contributed to two publications
